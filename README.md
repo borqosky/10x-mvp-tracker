@@ -94,11 +94,11 @@ Create a `.vscode/mcp.json` file in the root of your project with the following 
 
 ```json
 {
-  "mcpServers": {
+  "servers": {
     "10x-mvp-tracker": {
       "command": "npx",
       "args": ["@przeprogramowani/10x-mvp-tracker"],
-      "transport": "stdio"
+      "type": "stdio"
     }
   }
 }
